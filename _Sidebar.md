@@ -4,7 +4,7 @@
 - Processes
     - …
 - Instructions
-    - [[Test New Project]]
+    - [[Test New CMS Site]]
  - Troubleshooting
     - [AttributeError _CONSOLE_LOG_ENABLED](https://github.com/TACC/Core-CMS/wiki/AttributeError-_CONSOLE_LOG_ENABLED)
 - Proposals
